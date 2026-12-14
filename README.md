@@ -4,6 +4,17 @@
 </p>
 
 
+### 🧑‍💻 About me
+
+- 🖥️ **VMware ESXi 8.0 / vSphere** cluster: 4 hosts, 35–45 VMs. Migrated every VM from Proxmox to ESXi.
+- 👥 **Active Directory** built from scratch: several domain controllers with replication, DNS, DHCP, GPO, ~80 users.
+- 📈 **Monitoring for 40+ targets** with Prometheus, Grafana, Alertmanager and Zabbix: network gear, DCs, NAS, ~17 Linux servers, Kubernetes, vSphere. Alerts go to Discord, and the stack deploys through its own CI pipeline.
+- ⚙️ **Terraform + Ansible roles run by self-hosted GitLab CI/CD** that deploy VMs and services, including into Kubernetes.
+- 🪵 **Centralised logging and backups**: Loki + Promtail, Grafana Alloy, ELK; Proxmox Backup Server, Veeam; PostgreSQL/MySQL replication.
+- 🌐 **Networks** on Cisco, MikroTik and Alcatel-Lucent; topology rebuilt and configured in PNETLab.
+
+---
+
 ### 🚀 MY TECHSTACK
 
 <p align="left">
@@ -54,6 +65,9 @@
 <p align="left">
   <a href="mailto:danildoom9@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="mailto:latesh18@ukr.net">
+    <img src="https://img.shields.io/badge/latesh18%40ukr.net-0057B7?style=for-the-badge" alt="Email latesh18@ukr.net" />
   </a>
   <a href="https://t.me/asinnoy" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
