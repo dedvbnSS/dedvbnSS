@@ -13,11 +13,6 @@
 - 🪵 **Centralised logging and backups**: Loki + Promtail, Grafana Alloy, ELK; Proxmox Backup Server, Veeam; PostgreSQL/MySQL replication.
 - 🌐 **Networks** on Cisco, MikroTik and Alcatel-Lucent; topology rebuilt and configured in PNETLab.
 
-<p align="center">
-  <!-- Анімований термінал: assets/terminal.svg -->
-  <a href="https://github.com/dedvbnSS/homelab_iac"><img src="assets/terminal.svg" width="100%" alt="Terminal: terraform plan and apply create a VM on vSphere, ansible-playbook configures it, Prometheus now sees 42 targets up" /></a>
-</p>
-
 ---
 
 ### 🚀 MY TECHSTACK
