@@ -14,8 +14,8 @@
 - 🌐 **Networks** on Cisco, MikroTik and Alcatel-Lucent; topology rebuilt and configured in PNETLab.
 
 <p align="center">
-  <!-- Анімована сцена: assets/anime.svg -->
-  <img src="assets/anime.svg" width="100%" alt="Anime-style night city with binary rain of zeros and ones, power lines, moon and sakura petals" />
+  <!-- Анімована картинка: assets/statue.svg -->
+  <img src="assets/statue.svg" width="100%" alt="Marble statue in a helmet with the lettering «Любимое дело», film grain, light and glitch effects" />
 </p>
 
 ---
