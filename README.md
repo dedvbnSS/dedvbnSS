@@ -1,6 +1,6 @@
 <p align="center">
-  <!-- Твоя гіфка з Pinterest як головний баннер -->
-  <img src="https://cdn.pfps.gg/banners/70493-need-moneyy.png" width="100%" />
+  <!-- Анімований банер: assets/banner.svg -->
+  <img src="assets/banner.svg" width="100%" alt="Daniil Zhyhir: GitLab CI → Terraform → vSphere → Ansible → VMs → Prometheus → Alertmanager → Discord → fix" />
 </p>
 
 
