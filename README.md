@@ -1,6 +1,6 @@
 <p align="center">
   <!-- Анімований банер: assets/banner.svg -->
-  <img src="assets/banner.svg" width="100%" alt="Daniil Zhyhir: GitLab CI → Terraform → vSphere → Ansible → VMs → Prometheus → Alertmanager → Discord → fix" />
+  <img src="assets/banner.svg" width="100%" alt="DevOps loop: GitLab CI → Terraform → vSphere → Ansible → VMs; Prometheus monitoring → Alertmanager → Discord" />
 </p>
 
 
