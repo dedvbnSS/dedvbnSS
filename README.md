@@ -13,6 +13,11 @@
 - 🪵 **Centralised logging and backups**: Loki + Promtail, Grafana Alloy, ELK; Proxmox Backup Server, Veeam; PostgreSQL/MySQL replication.
 - 🌐 **Networks** on Cisco, MikroTik and Alcatel-Lucent; topology rebuilt and configured in PNETLab.
 
+<p align="center">
+  <!-- Анімована сцена: assets/anime.svg -->
+  <img src="assets/anime.svg" width="100%" alt="Anime-style night city with binary rain of zeros and ones, power lines, moon and sakura petals" />
+</p>
+
 ---
 
 ### 🚀 MY TECHSTACK
