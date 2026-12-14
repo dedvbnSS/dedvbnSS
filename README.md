@@ -1,6 +1,6 @@
 <p align="center">
   <!-- Анімований банер: assets/banner.svg -->
-  <img src="assets/banner.svg" width="100%" alt="DevOps loop: GitLab CI → Terraform → vSphere → Ansible → VMs; Prometheus monitoring → Alertmanager → Discord" />
+  <img src="assets/banner.svg" width="100%" alt="Grafana-style infrastructure dashboard: targets, alerts, vSphere, Active Directory, Deye power, CPU, uplink traffic, datastores, alert list" />
 </p>
 
 
